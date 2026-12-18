@@ -1,0 +1,23 @@
+name: orkosi
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - marketing
+    - seo
+    - social-media
+    - remote
+about:
+  title: Orkosi
+  description: Run the marketing of a website you already have (search audit, social posts, blog, ads, e-mail) and build, deploy and host web apps from plain-language tasks
+  icon: https://www.google.com/s2/favicons?domain=orkosi.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://orkosi.com/api/v1/public/mcp
+oauth:
+  - provider: orkosi
+    secret: orkosi.personal_access_token
+    env: ORKOSI_PERSONAL_ACCESS_TOKEN
